@@ -38,3 +38,4 @@ main.g .out .tag{color:#8dff9c;font-weight:600}
 main.g .out .n{font-family:"Barlow Condensed",Impact,sans-serif;font-style:italic;font-weight:900;font-size:64px;line-height:1}
 main.g .dl{display:inline-flex;padding:16px 24px;border-radius:12px;background:#3dff5a;color:#04130a!important;font-weight:800;text-decoration:none}
 @media(max-width:560px){main.g .calc{padding:20px}main.g .out .n{font-size:52px}main.g .dl{width:100%;justify-content:center}}
+@media(max-width:560px){main.g table,main.g tbody,main.g tr,main.g td{display:block;width:100%}main.g tr:first-child{display:none}main.g tr{border-bottom:1px solid #2c5a33;padding:8px 0}main.g td{border:0;padding:6px 14px}main.g td[data-label]:before{content:attr(data-label);display:block;font-size:12px;color:#8dff9c;text-transform:uppercase;letter-spacing:.06em;font-weight:600}main.g td:first-child{font-size:18px;font-weight:700;color:#fff}main.g td:first-child:before{display:none}}
