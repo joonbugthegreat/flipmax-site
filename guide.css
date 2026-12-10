@@ -39,3 +39,15 @@ main.g .out .n{font-family:"Barlow Condensed",Impact,sans-serif;font-style:itali
 main.g .dl{display:inline-flex;padding:16px 24px;border-radius:12px;background:#8CF25A;color:#061006!important;font-weight:800;text-decoration:none}
 @media(max-width:560px){main.g .calc{padding:20px}main.g .out .n{font-size:52px}main.g .dl{width:100%;justify-content:center}}
 @media(max-width:560px){main.g table,main.g tbody,main.g tr,main.g td{display:block;width:100%}main.g tr:first-child{display:none}main.g tr{border-bottom:1px solid #3B6428;padding:8px 0}main.g td{border:0;padding:6px 14px}main.g td[data-label]:before{content:attr(data-label);display:block;font-size:12px;color:#8CF25A;text-transform:uppercase;letter-spacing:.06em;font-weight:600}main.g td:first-child{font-size:18px;font-weight:700;color:#fff}main.g td:first-child:before{display:none}}
+main.g .save{margin-top:16px;padding:20px;border:1px dashed #3B6428;border-radius:18px;background:#0B120A}
+main.g .save label{display:block;color:#fff;font-weight:700;font-size:19px}
+main.g .save label span{display:block;color:#b8c2ba;font-weight:400;font-size:15px;line-height:1.5;margin-top:6px}
+main.g .save .row{display:flex;gap:10px;margin-top:14px}
+main.g .save input{flex:1;min-width:0;height:56px;border-radius:12px;border:1px solid #2A2B29;background:#0E0F0D;color:#fff;font:inherit;font-size:17px;padding:0 16px}
+main.g .save button{height:56px;padding:0 22px;border:0;border-radius:12px;background:#8CF25A;color:#061006;font:inherit;font-weight:800;font-size:16px;cursor:pointer;white-space:nowrap}
+main.g .save button:disabled{opacity:.6;cursor:default}
+main.g .save .msg{margin:12px 0 0;color:#8CF25A;font-size:16px;font-weight:600}
+main.g .save .msg:empty{display:none}
+main.g .save .fine{margin:10px 0 0;font-size:13px;color:#7f8b81;line-height:1.5}
+main.g .save.done .row{display:none}
+@media(max-width:560px){main.g .save .row{flex-direction:column}main.g .save input{flex:none;width:100%}main.g .save button{width:100%}}

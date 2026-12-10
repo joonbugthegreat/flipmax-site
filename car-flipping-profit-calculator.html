@@ -34,7 +34,7 @@ details p{margin:10px 0 0}
 {"@type":"Question","name":"How do you calculate profit on a car flip?","acceptedAnswer":{"@type":"Answer","text":"Take what the car sells for. Subtract the price you paid, your repairs, and your fees like title, registration and listing costs. What is left is your profit before taxes."}},
 {"@type":"Question","name":"Why check a lower sale price?","acceptedAnswer":{"@type":"Answer","text":"Cars often sell for less than you hope, or take longer to sell. Checking a lower price shows whether the flip still works if that happens."}},
 {"@type":"Question","name":"Does this include taxes?","acceptedAnswer":{"@type":"Answer","text":"No. The result is before income taxes. Ask a tax professional how flipping income is taxed where you live."}},
-{"@type":"Question","name":"Is the calculator free?","acceptedAnswer":{"@type":"Answer","text":"Yes. It runs in your browser, needs no account, and the numbers you type are not sent anywhere."}}
+{"@type":"Question","name":"Is the calculator free?","acceptedAnswer":{"@type":"Answer","text":"Yes. It runs in your browser and needs no account. The numbers you type are not sent anywhere unless you tap Save this deal."}}
 ]}]}
 </script>
 </head><body><header class="top"><a class="logo" href="/">Flip<b>Max</b></a><nav class="nav"><a href="/max-bid-calculator">Max bid calculator</a><a href="/is-this-car-a-good-deal">Deal check</a><a href="/car-flipping-profit-calculator">Profit calculator</a><a class="btn" href="/#join">Get early access</a></nav></header><div class="ghero"><div class="in"><p class="chip">Free tool</p><h1>Car flipping profit calculator</h1><p class="intro">Check the numbers before you buy a car to flip. Start with what you think it can sell for. Take away the price you pay, your fees and your repairs. What is left is your estimated profit before taxes.</p></div></div><main class="g">
@@ -54,8 +54,14 @@ details p{margin:10px 0 0}
 <p class="math" id="math"></p>
 <p class="math" id="low"></p>
 </div>
+<form class="save" id="save" novalidate>
+<label for="sv">Save this deal<span>FlipMax is not out yet. Leave your email and we will send this deal back to you once, the day the app is live.</span></label>
+<div class="row"><input id="sv" type="email" name="email" placeholder="you@email.com" autocomplete="email" required><button type="submit">Save this deal</button></div>
+<p class="msg" id="svm" role="status"></p>
+<p class="fine">We save your email and the numbers above. One email, then nothing more. <a href="/privacy">Privacy Policy</a></p>
+</form>
 </div>
-<p class="note">Simple math on your own numbers, before income taxes. An estimate, not a guarantee of what a car will sell for. Nothing you type leaves your browser.</p>
+<p class="note">Simple math on your own numbers, before income taxes. An estimate, not a guarantee of what a car will sell for. Nothing you type leaves your browser unless you tap Save this deal.</p>
 
 <section>
 <h2>How to read the result</h2>
@@ -79,7 +85,7 @@ details p{margin:10px 0 0}
 <details><summary>How do you calculate profit on a car flip?</summary><p>Take what the car sells for. Subtract the price you paid, your repairs, and your fees like title, registration and listing costs. What is left is your profit before taxes.</p></details>
 <details><summary>Why check a lower sale price?</summary><p>Cars often sell for less than you hope, or take longer to sell. Checking a lower price shows whether the flip still works if that happens.</p></details>
 <details><summary>Does this include taxes?</summary><p>No. The result is before income taxes. Ask a tax professional how flipping income is taxed where you live.</p></details>
-<details><summary>Is the calculator free?</summary><p>Yes. It runs in your browser, needs no account, and the numbers you type are not sent anywhere.</p></details>
+<details><summary>Is the calculator free?</summary><p>Yes. It runs in your browser and needs no account. The numbers you type are not sent anywhere unless you tap Save this deal.</p></details>
 </section>
 
 <p class="note">Guides: <a href="/how-to-find-cars-to-flip">How to find cars to flip</a> · <a href="/car-flipping-costs">Car flipping costs</a> · <a href="/best-cars-to-flip">Best cars to flip</a></p>
@@ -100,4 +106,5 @@ low.textContent='If it sells for 10 percent less ('+usd(sell*0.9)+'): '+(pl<0?'l
 run();
 })();
 </script>
+<script src="/save-deal.js" defer></script>
 </body></html>

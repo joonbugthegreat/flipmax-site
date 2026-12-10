@@ -35,7 +35,7 @@ details p{margin:10px 0 0}
 {"@type":"Question","name":"How do you calculate the max bid for a car you plan to flip?","acceptedAnswer":{"@type":"Answer","text":"Start with what the car can sell for. Subtract your repairs, your fees and title costs, any other costs, and the profit you want. What is left is your max bid."}},
 {"@type":"Question","name":"What sell price should I use?","acceptedAnswer":{"@type":"Answer","text":"Look at several similar cars listed near you, same model, close in year and miles. Use the middle of those asking prices and take a little off, because asking prices are not selling prices."}},
 {"@type":"Question","name":"How much profit should I aim for on a flip?","acceptedAnswer":{"@type":"Answer","text":"That is your call. Pick a number that is worth your time and the risk on that car, and put it in before you look at the asking price. No calculator can promise a profit."}},
-{"@type":"Question","name":"Is the calculator free?","acceptedAnswer":{"@type":"Answer","text":"Yes. It runs in your browser, needs no account, and the numbers you type are not sent anywhere."}}
+{"@type":"Question","name":"Is the calculator free?","acceptedAnswer":{"@type":"Answer","text":"Yes. It runs in your browser and needs no account. The numbers you type are not sent anywhere unless you tap Save this deal."}}
 ]}]}
 </script>
 </head><body><header class="top"><a class="logo" href="/">Flip<b>Max</b></a><nav class="nav"><a href="/max-bid-calculator">Max bid calculator</a><a href="/is-this-car-a-good-deal">Deal check</a><a href="/car-flipping-profit-calculator">Profit calculator</a><a class="btn" href="/#join">Get early access</a></nav></header><div class="ghero"><div class="in"><p class="chip">Free tool</p><h1>Max bid calculator for used cars</h1><p class="intro">Before you buy a car to flip, work out your max bid. Start with what the car can sell for. Subtract your fees, your repairs and the profit you want. What is left is the most you should pay.</p></div></div><main class="g">
@@ -56,8 +56,14 @@ details p{margin:10px 0 0}
 <div class="n" id="res">$5,500</div>
 <p class="math" id="math">$8,000 sale, minus $1,000 costs, minus $1,500 profit.</p>
 </div>
+<form class="save" id="save" novalidate>
+<label for="sv">Save this deal<span>FlipMax is not out yet. Leave your email and we will send this deal back to you once, the day the app is live.</span></label>
+<div class="row"><input id="sv" type="email" name="email" placeholder="you@email.com" autocomplete="email" required><button type="submit">Save this deal</button></div>
+<p class="msg" id="svm" role="status"></p>
+<p class="fine">We save your email and the numbers above. One email, then nothing more. <a href="/privacy">Privacy Policy</a></p>
+</form>
 </div>
-<p class="note">This is simple math on your own numbers, an estimate and not a guarantee of what a car will sell for. Nothing you type leaves your browser.</p>
+<p class="note">This is simple math on your own numbers, an estimate and not a guarantee of what a car will sell for. Nothing you type leaves your browser unless you tap Save this deal.</p>
 
 <section>
 <h2>How to work out a max bid</h2>
@@ -94,7 +100,7 @@ details p{margin:10px 0 0}
 <details><summary>How do you calculate the max bid for a car you plan to flip?</summary><p>Start with what the car can sell for. Subtract your repairs, your fees and title costs, any other costs, and the profit you want. What is left is your max bid.</p></details>
 <details><summary>What sell price should I use?</summary><p>Look at several similar cars listed near you, same model, close in year and miles. Use the middle of those asking prices and take a little off, because asking prices are not selling prices.</p></details>
 <details><summary>How much profit should I aim for on a flip?</summary><p>That is your call. Pick a number that is worth your time and the risk on that car, and put it in before you look at the asking price. No calculator can promise a profit.</p></details>
-<details><summary>Is the calculator free?</summary><p>Yes. It runs in your browser, needs no account, and the numbers you type are not sent anywhere.</p></details>
+<details><summary>Is the calculator free?</summary><p>Yes. It runs in your browser and needs no account. The numbers you type are not sent anywhere unless you tap Save this deal.</p></details>
 <details><summary>Do I need a dealer license to flip cars?</summary><p>That depends on your state. Most states limit how many cars a person can sell in a year without one. Check your state's rule.</p></details>
 </section>
 
@@ -116,4 +122,5 @@ ids.forEach(function(id){document.getElementById(id).addEventListener('input',ru
 run();
 })();
 </script>
+<script src="/save-deal.js" defer></script>
 </body></html>
